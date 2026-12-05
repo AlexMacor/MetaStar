@@ -1,0 +1,170 @@
+molecule;atom_idx;atom_symbol;kcf_type;som_score;prediction
+AZD1;1;C;C8x;0,011121;0
+AZD1;2;C;C8y;0,002304;0
+AZD1;3;C;C8x;0,001739;0
+AZD1;4;C;C8y;0,011066;0
+AZD1;5;C;C8x;0,002526;0
+AZD1;6;C;C8y;0,023504;0
+AZD1;7;O;O2a;0,172083;0
+AZD1;8;C;C8y;0,107413;0
+AZD1;9;C;C8x;0,025415;0
+AZD1;10;N;N5x;0,077377;0
+AZD1;11;C;C8y;0,046038;0
+AZD1;12;C;C8x;0,038541;0
+AZD1;13;N;N5x;0,073913;0
+AZD1;14;C;C5a;0,540528;1
+AZD1;15;N;N1y;0,231416;0
+AZD1;16;O;O5a;0,140781;0
+AZD1;17;C;C1x;0,056638;0
+AZD1;18;C;C1x;0,043534;0
+AZD1;19;C;C1x;0,050517;0
+AZD1;20;O;O2a;0,091714;0
+AZD1;21;C;C1c;0,147172;0
+AZD1;22;C;C1b;0,165822;0
+AZD1;23;O;O2a;0,174075;0
+AZD1;24;C;C1a;0,140444;0
+AZD1;25;C;C1a;0,024184;0
+AZD1;26;C;C5a;0,267648;0
+AZD1;27;N;N1b;0,447108;0
+AZD1;28;C;C8y;0,014436;0
+AZD1;29;C;C8x;0,017473;0
+AZD1;30;N;N5x;0,044876;0
+AZD1;31;C;C8y;0,017879;0
+AZD1;32;C;C8x;0,05346;0
+AZD1;33;N;N5x;0,061722;0
+AZD1;34;C;C1a;0,043969;0
+AZD1;35;O;O5a;0,03768;0
+AZD7;1;C;C8y;0,028114;0
+AZD7;2;C;C8y;0,008915;0
+AZD7;3;N;N5x;0,105003;0
+AZD7;4;C;C8y;0,047975;0
+AZD7;5;N;N5x;0,02285;0
+AZD7;6;C;C8y;0,048282;0
+AZD7;7;N;N1b;0,168317;0
+AZD7;8;C;C1c;0,1849;0
+AZD7;9;C;C1a;0,004614;0
+AZD7;10;C;C1b;0,172067;0
+AZD7;11;O;O1a;0,239013;0
+AZD7;12;S;S2a;0,255158;0
+AZD7;13;C;C1b;0,073686;0
+AZD7;14;C;C8y;0,012309;0
+AZD7;15;C;C8y;0,048184;0
+AZD7;16;C;C8y;0,017285;0
+AZD7;17;C;C8x;0,016959;0
+AZD7;18;C;C8x;0,023359;0
+AZD7;19;C;C8x;0,022633;0
+AZD7;20;F;X;0,035508;0
+AZD7;21;F;X;0,065707;0
+AZD7;22;N;N4x;0,115241;0
+AZD7;23;S;S2x;0,4037;0
+AZD7;24;C;C8y;0,196534;0
+AZD7;25;O;O5x;0,156064;0
+Dasabuvir;1;S;S4a;0,976944;1
+Dasabuvir;2;O;O2a;0,128778;0
+Dasabuvir;3;O;O5x;0,025476;0
+Dasabuvir;4;O;O5x;0,100563;0
+Dasabuvir;5;O;O3c;0,534383;1
+Dasabuvir;6;O;O3c;0,525779;1
+Dasabuvir;7;N;N4y;0,225518;0
+Dasabuvir;8;N;N4x;0,096487;0
+Dasabuvir;9;N;N1b;0,873706;1
+Dasabuvir;10;C;C1d;0,169083;0
+Dasabuvir;11;C;C8y;0,038294;0
+Dasabuvir;12;C;C8y;0,025809;0
+Dasabuvir;13;C;C1a;0,079736;0
+Dasabuvir;14;C;C1a;0,081972;0
+Dasabuvir;15;C;C1a;0,081289;0
+Dasabuvir;16;C;C8y;0,010242;0
+Dasabuvir;17;C;C8x;0,087397;0
+Dasabuvir;18;C;C8y;0,061506;0
+Dasabuvir;19;C;C8x;0,064519;0
+Dasabuvir;20;C;C8y;0,002525;0
+Dasabuvir;21;C;C8x;0,005897;0
+Dasabuvir;22;C;C8y;0,00283;0
+Dasabuvir;23;C;C8x;0,012266;0
+Dasabuvir;24;C;C8y;0,001563;0
+Dasabuvir;25;C;C8x;0,014107;0
+Dasabuvir;26;C;C8y;0,061206;0
+Dasabuvir;27;C;C8x;0,083563;0
+Dasabuvir;28;C;C8x;0,010403;0
+Dasabuvir;29;C;C8x;0,021462;0
+Dasabuvir;30;C;C8y;0,019022;0
+Dasabuvir;31;C;C1a;0,171727;0
+Dasabuvir;32;C;C8x;0,019209;0
+Dasabuvir;33;C;C8x;0,10325;0
+Dasabuvir;34;C;C8y;0,084007;0
+Dasabuvir;35;C;C1a;0,011092;0
+Epacadostat;1;Br;X;0,147335;0
+Epacadostat;2;S;S4a;0,708384;1
+Epacadostat;3;F;X;0,022751;0
+Epacadostat;4;O;O2x;0,01752;0
+Epacadostat;5;O;O3c;0,261354;0
+Epacadostat;6;O;O3c;0,269556;0
+Epacadostat;7;O;O1b;0,238233;0
+Epacadostat;8;N;N1b;0,117937;0
+Epacadostat;9;N;N1b;0,313563;0
+Epacadostat;10;N;N5x;0,067923;0
+Epacadostat;11;N;N5x;0,093698;0
+Epacadostat;12;N;N1b;0,289228;0
+Epacadostat;13;N;N1a;0,110634;0
+Epacadostat;14;N;N2b;0,318202;0
+Epacadostat;15;C;C1b;0,050269;0
+Epacadostat;16;C;C1b;0,039416;0
+Epacadostat;17;C;C8y;0,010594;0
+Epacadostat;18;C;C8y;0,003192;0
+Epacadostat;19;C;C2c;0,234439;0
+Epacadostat;20;C;C8y;0,036772;0
+Epacadostat;21;C;C8x;0,016709;0
+Epacadostat;22;C;C8x;0,032446;0
+Epacadostat;23;C;C8y;0,030284;0
+Epacadostat;24;C;C8x;0,018792;0
+Epacadostat;25;C;C8y;0,007688;0
+Levobunolol;1;O;O2a;0,194054;0
+Levobunolol;2;O;O1a;0,255181;0
+Levobunolol;3;O;O5x;0,061764;0
+Levobunolol;4;N;N1b;0,377572;0
+Levobunolol;5;C;C1d;0,028366;0
+Levobunolol;6;C;C1x;0,03749;0
+Levobunolol;7;C;C8y;0,006977;0
+Levobunolol;8;C;C1b;0,118699;0
+Levobunolol;9;C;C1x;0,029813;0
+Levobunolol;10;C;C1c;0,1681;0
+Levobunolol;11;C;C1x;0,076927;0
+Levobunolol;12;C;C8y;0,044032;0
+Levobunolol;13;C;C1a;0,021204;0
+Levobunolol;14;C;C1a;0,021795;0
+Levobunolol;15;C;C1a;0,020558;0
+Levobunolol;16;C;C8y;0,030122;0
+Levobunolol;17;C;C1b;0,244046;0
+Levobunolol;18;C;C5x;0,347616;0
+Levobunolol;19;C;C8x;0,008817;0
+Levobunolol;20;C;C8x;0,006664;0
+Levobunolol;21;C;C8x;0,004403;0
+mgluR5 compound 2;1;C;C8x;0,02631;0
+mgluR5 compound 2;2;N;N5x;0,158706;0
+mgluR5 compound 2;3;C;C8y;0,052213;0
+mgluR5 compound 2;4;C;C8y;0,041558;0
+mgluR5 compound 2;5;C;C8x;0,018267;0
+mgluR5 compound 2;6;C;C8x;0,035664;0
+mgluR5 compound 2;7;C;C3b;0,168684;0
+mgluR5 compound 2;8;C;C3b;0,174368;0
+mgluR5 compound 2;9;C;C8y;0,057186;0
+mgluR5 compound 2;10;C;C8x;0,132447;0
+mgluR5 compound 2;11;N;N5x;0,207811;0
+mgluR5 compound 2;12;C;C8x;0,064166;0
+mgluR5 compound 2;13;C;C8y;0,108918;0
+mgluR5 compound 2;14;C;C8x;0,050847;0
+mgluR5 compound 2;15;F;X;0,189614;0
+mgluR5 compound 2;16;C;C1y;0,182574;0
+mgluR5 compound 2;17;N;N1x;0,728234;1
+mgluR5 compound 2;18;C;C7x;0,480548;0
+mgluR5 compound 2;19;O;O7x1;0,210473;0
+mgluR5 compound 2;20;C;C1y;0,209201;0
+mgluR5 compound 2;21;C;C8y;0,02973;0
+mgluR5 compound 2;22;C;C8x;0,011541;0
+mgluR5 compound 2;23;C;C8x;0,030322;0
+mgluR5 compound 2;24;C;C8y;0,008462;0
+mgluR5 compound 2;25;C;C8x;0,031654;0
+mgluR5 compound 2;26;C;C8x;0,011436;0
+mgluR5 compound 2;27;F;X;0,062662;0
+mgluR5 compound 2;28;O;O6a2;0,040523;0

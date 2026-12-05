@@ -1,0 +1,67 @@
+Molecule;ClassID;Class;ClassViol;AtomID;AtomViol
+AZD1;1;Oxidation of Csp3;0;21;0
+AZD1;1;Oxidation of Csp3;0;24;0
+AZD1;1;Oxidation of Csp3;0;25;0
+AZD1;1;Oxidation of Csp3;0;34;0
+AZD1;5;Redox reactions of R3N;0;13;0
+AZD1;5;Redox reactions of R3N;0;33;0
+AZD1;12;Hydrolysis of amides, lactams and peptides;0;14;0
+AZD1;12;Hydrolysis of amides, lactams and peptides;0;26;0
+AZD1;22;N- and S-Glucuronidations // All other glycosilations;0;10;0
+AZD1;22;N- and S-Glucuronidations // All other glycosilations;0;13;0
+AZD1;22;N- and S-Glucuronidations // All other glycosilations;0;27;0
+AZD1;22;N- and S-Glucuronidations // All other glycosilations;0;30;0
+AZD1;22;N- and S-Glucuronidations // All other glycosilations;0;33;0
+AZD7;8;Oxidation and reduction of S atoms;0;12;0
+AZD7;8;Oxidation and reduction of S atoms;0;23;0
+AZD7;12;Hydrolysis of amides, lactams and peptides;0;24;0
+AZD7;22;N- and S-Glucuronidations // All other glycosilations;0;3;0
+AZD7;22;N- and S-Glucuronidations // All other glycosilations;0;5;0
+AZD7;22;N- and S-Glucuronidations // All other glycosilations;0;7;0
+AZD7;22;N- and S-Glucuronidations // All other glycosilations;0;11;0
+AZD7;22;N- and S-Glucuronidations // All other glycosilations;0;12;0
+AZD7;22;N- and S-Glucuronidations // All other glycosilations;0;22;0
+AZD7;26;CoASH-Ligation followed by amino acid conjugations or other sequels;0;24;0
+AZD7;27;Methylations (O-, N-, S-);0;3;0
+AZD7;27;Methylations (O-, N-, S-);0;5;0
+AZD7;27;Methylations (O-, N-, S-);0;7;0
+AZD7;27;Methylations (O-, N-, S-);0;11;0
+AZD7;27;Methylations (O-, N-, S-);0;12;0
+Dasabuvir;1;Oxidation of Csp3;0;13;0
+Dasabuvir;1;Oxidation of Csp3;0;14;0
+Dasabuvir;1;Oxidation of Csp3;0;15;0
+Dasabuvir;1;Oxidation of Csp3;0;31;0
+Dasabuvir;1;Oxidation of Csp3;0;35;0
+Dasabuvir;5;Redox reactions of R3N;0;7;0
+Dasabuvir;12;Hydrolysis of amides, lactams and peptides;0;26;0
+Dasabuvir;12;Hydrolysis of amides, lactams and peptides;0;34;0
+Dasabuvir;22;N- and S-Glucuronidations // All other glycosilations;0;7;0
+Dasabuvir;22;N- and S-Glucuronidations // All other glycosilations;0;8;0
+Dasabuvir;22;N- and S-Glucuronidations // All other glycosilations;0;9;0
+Epacadostat;5;Redox reactions of R3N;0;9;0
+Epacadostat;6;Oxidation of >NH, >NOH and -N=O // Reduction of -NO2, -N=O, >NOH, etc;0;14;1
+Epacadostat;6;Oxidation of >NH, >NOH and -N=O // Reduction of -NO2, -N=O, >NOH, etc;0;15;1
+Epacadostat;12;Hydrolysis of amides, lactams and peptides;0;20;0
+Epacadostat;21;O-Glucuronidations & glycosylations;0;7;0
+Epacadostat;23;Sulfonations (O-, N-, ...);0;7;0
+Epacadostat;23;Sulfonations (O-, N-, ...);0;14;0
+Epacadostat;25;Acetylations & acylations;0;4;0
+Epacadostat;25;Acetylations & acylations;0;7;0
+Epacadostat;25;Acetylations & acylations;0;14;0
+Levobunolol;1;Oxidation of Csp3;0;10;0
+Levobunolol;1;Oxidation of Csp3;0;13;0
+Levobunolol;1;Oxidation of Csp3;0;14;0
+Levobunolol;1;Oxidation of Csp3;0;15;0
+Levobunolol;3;-CHOH  <->  >C=O  ->  -COOH;0;2;0
+Levobunolol;21;O-Glucuronidations & glycosylations;0;2;0
+Levobunolol;22;N- and S-Glucuronidations // All other glycosilations;0;1;0
+Levobunolol;22;N- and S-Glucuronidations // All other glycosilations;0;4;0
+Levobunolol;23;Sulfonations (O-, N-, ...);0;2;0
+Levobunolol;26;CoASH-Ligation followed by amino acid conjugations or other sequels;0;18;0
+Levobunolol;27;Methylations (O-, N-, S-);0;1;0
+Levobunolol;27;Methylations (O-, N-, S-);0;2;0
+Levobunolol;27;Methylations (O-, N-, S-);0;4;0
+mgluR5 compound 2;5;Redox reactions of R3N;0;11;0
+mgluR5 compound 2;12;Hydrolysis of amides, lactams and peptides;0;18;0
+mgluR5 compound 2;22;N- and S-Glucuronidations // All other glycosilations;0;2;0
+mgluR5 compound 2;22;N- and S-Glucuronidations // All other glycosilations;0;11;0
